@@ -1,0 +1,47 @@
+
+body {
+  margin: 0;
+  background: #0f1015;
+  color: white;
+  font-family: 'Space Grotesk', sans-serif;
+  overflow-x: hidden;
+}
+header {
+  text-align: center;
+  padding: 40px 20px;
+}
+.logo {
+  width: 80px;
+  vertical-align: middle;
+}
+main {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+footer {
+  text-align: center;
+  color: rgba(255,255,255,0.5);
+  margin-top: 60px;
+  padding: 20px;
+}
+.bg-logo {
+  position: fixed;
+  top: -100px;
+  right: -150px;
+  width: 600px;
+  height: 600px;
+  background: url('logo.svg') no-repeat center;
+  background-size: contain;
+  opacity: 0.18;
+  filter: drop-shadow(0 0 30px rgba(255,150,40,0.4));
+  animation: metal 6s linear infinite;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+@keyframes metal {
+  0% { filter: drop-shadow(0 0 20px rgba(255,120,20,0.3)) saturate(1); }
+  50% { filter: drop-shadow(0 0 45px rgba(255,230,140,0.8)) saturate(1.4); }
+  100% { filter: drop-shadow(0 0 20px rgba(255,120,20,0.3)) saturate(1); }
+}
